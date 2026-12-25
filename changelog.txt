@@ -1,1 +1,8 @@
-Oh yeah and
+An apology, and what happens next
+To everyone who downloaded SCP: Chaos Containment,
+I'm sorry. The release was not in the state it should have been in. Many
+  of you ran into bugs, crashes and broken features.
+What's happening now
+I'll use the time to fix the bugs that are present at the moment. This
+  includes the multiplayer problems, crashes and sync issues that were
+... more on our Discord
